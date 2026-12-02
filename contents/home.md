@@ -1,7 +1,7 @@
 [![LCDGITH](https://img.shields.io/badge/LCDGITH-github-blue?logo=github)](https://github.com/LCDGITH)
 
-I am a first-year PhD Student at the School of Information Management, Nanjing University. My major is Information Resources Management. <br>
-我是南京大学信息管理学院一年级博士候选人，我的专业是信息资源管理。
+I am a second-year PhD Student at the School of Information Management, Nanjing University. My major is Information Resources Management. <br>
+我是南京大学信息管理学院二年级博士候选人，我的专业是信息资源管理。
 
 #### Email/邮箱
 
